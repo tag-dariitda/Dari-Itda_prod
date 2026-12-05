@@ -1,0 +1,7 @@
+.envrc
+.env
+.env.local
+.env.*.local
+.gitconfig
+CLAUDE.md
+.mcp.json
